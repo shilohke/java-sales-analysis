@@ -1,7 +1,5 @@
 # Test Plan – Sales Analysis
 
-Indices start at 0. All tests were run with `SalesAnalysisTest.java`.
-
 | # | Test | Input | Expected | Actual | Result |
 |---|---|---|---|---|---|
 | 1 | Provided data | {12,-8,15,18,-22,10,14,-5,20,8,-25,6} | Jan–Oct (0..9), total 62 | 0..9, total 62 | Pass |
