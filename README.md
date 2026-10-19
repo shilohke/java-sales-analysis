@@ -4,9 +4,8 @@ A Java program that finds the consecutive months with the highest combined sales
 
 ## Compile and Run
 ```
-javac -d out src/*.java
-java -cp out SalesAnalysis
-java -cp out SalesAnalysisTest
+javac SalesAnalysis.java
+java SalesAnalysis
 ```
 
 ## Output
