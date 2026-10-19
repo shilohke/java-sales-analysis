@@ -21,3 +21,6 @@ Total Sales Change: 62.0 million
 ## Limitations
 - Data is hard-coded in `main` (no user or file input).
 - Assumes at least one value and arrays of equal length.
+
+## Video Explanation
+https://www.youtube.com/watch?v=STQFyhKk6Ho
